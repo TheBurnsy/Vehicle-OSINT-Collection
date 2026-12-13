@@ -98,6 +98,7 @@ A comprehensive list of websites, add-ons, repositories, and other tools useful 
 | --- | --- |
 | [FaxVin (Vin Search)](https://www.faxvin.com/) | finds information related to VIN number with VIN check and VIN decoder |
 | [VehicleHistory.com VIN Search](https://www.vehiclehistory.com/) | finds information and history related to VIN number |
+| [UserSearch](https://usersearch.com/) | researches ownership and business records associated with supported VINs through premium data sources integrated in one OSINT platform; account required, premium data paid, coverage varies by source and country |
 | [Vindecoderz](https://www.vindecoderz.com/) | free VIN decoder |
 | [Bimmwer.work](https://bimmer.work/) | bmw specific VIN decoder with full optional list
 | [Ford Vin Search](https://www.fordvinlookup.com/)| Ford VIN decoder |
